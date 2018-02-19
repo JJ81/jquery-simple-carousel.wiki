@@ -14,7 +14,7 @@
 * 플러그인명 : jquery-simple-carousel
 * 현재버전 : 1.0.3
 * 현재 구현된 옵션 사항은 아래와 같습니다.
-* 추가 구현될 옵션은 JS코드 혹은 Project ToDo 리스트를 참고하세요.
+* 추가 구현될 옵션은 JS코드 혹은 [Project ToDo 리스트](https://github.com/JJ81/jquery-simple-carousel/projects/1)를 참고하세요.
 ```
 $('.carousel-container').SimpleCarousel({
     slide : '.carousel-slide'
